@@ -1,16 +1,26 @@
 # Windows Subsystem for Android with GApps
 
-[日本語版に移動](/README.md)
+[Japanese Version](/README.md)
 
 > [!WARNING]
-> The [WSA](https://learn.microsoft.com/en-us/previous-versions/windows/android/wsa/) itself was discontinued on March 5, 2025.
-
+> [WSA](https://learn.microsoft.com/en-us/previous-versions/windows/android/wsa/) itself was discontinued on March 5, 2025.
 
 A version of WSA with Google Apps, built using [MagiskOnWSALocal](https://github.com/LSPosed/MagiskOnWSALocal).  
 Also supports English.
-# Recommended Software
 
-## [WSA_Pacman](https://github.com/alesimula/wsa_pacman)
-An APK installer for WSA.
-> [!CAUTION]
-> You must enable Developer mode from the **WSA app screen** to install APKs.
+# How to install apps
+## Install from Google Play
+Most apps can be installed this way.
+
+## Install an APK file
+We found a method that lets you install APK files without using ADB, so here is how to use it.
+
+1. Place the APK file in your user folder.
+2. Turn on `Advanced settings / Experimental features / Share user folder`.
+3. Open `System / Files` and open the `Windows` folder to find the familiar file groups.
+4. Click the APK file.
+5. Open it with the package installer.
+
+For the second and subsequent attempts, start again from step 3.
+
+This method allows you to open APK files without using ADB.
