@@ -8,7 +8,7 @@
 A version of WSA with Google Apps, built using [MagiskOnWSALocal](https://github.com/LSPosed/MagiskOnWSALocal).  
 Also supports English.
 
-# How to install apps
+# How to install Android apps
 ## Install from Google Play
 Most apps can be installed this way.
 
