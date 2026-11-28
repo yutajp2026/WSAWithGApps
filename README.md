@@ -7,7 +7,7 @@
 
 [MagiskOnWSALocal](https://github.com/LSPosed/MagiskOnWSALocal)でビルドしたGoogle Apps入りWSA。  
 英語にも対応。
-# アプリのインストール方法
+# Androidアプリのインストール方法
 ## Google Playからインストール
 大体のアプリはこの方法でインストールできます。
 ## APKファイルのインストール
